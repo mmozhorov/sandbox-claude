@@ -1,0 +1,17 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(ssh vps:*)",
+      "Bash(ssh -t vps:*)",
+      "Bash(ssh -o *:*vps*)",
+      "Bash(ssh root@204.168.141.228:*)",
+      "Bash(scp:*vps:*)",
+      "Bash(scp:*204.168.141.228:*)",
+      "Bash(rsync:*vps:*)",
+      "Bash(rsync:*204.168.141.228:*)",
+      "Bash(sftp vps:*)",
+      "Bash(ssh-keygen:*)",
+      "Bash(ssh-keyscan:*)"
+    ]
+  }
+}
