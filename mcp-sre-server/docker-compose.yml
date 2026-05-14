@@ -7,7 +7,6 @@ services:
       - "127.0.0.1:3100:3100"
     volumes:
       - /var/run/docker.sock:/var/run/docker.sock:ro
-      - ./data:/data
     environment:
       PORT: "3100"
       MCP_SECRET: ${MCP_SECRET}

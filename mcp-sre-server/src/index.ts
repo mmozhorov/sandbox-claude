@@ -4,7 +4,6 @@ import { StreamableHTTPServerTransport } from "@modelcontextprotocol/sdk/server/
 import { registerDockerTools } from "./tools/docker.js";
 import { registerHostTools } from "./tools/host.js";
 import { registerPrometheusTools } from "./tools/prometheus.js";
-import { registerMemoryTools } from "./tools/memory.js";
 
 const PORT = parseInt(process.env.PORT ?? "3100");
 const SECRET = process.env.MCP_SECRET;
@@ -30,7 +29,6 @@ function createServer(): McpServer {
   registerDockerTools(server);
   registerHostTools(server);
   registerPrometheusTools(server);
-  registerMemoryTools(server);
   return server;
 }
 

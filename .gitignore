@@ -31,5 +31,9 @@ kalininsky_sqm_price.png
 # Data files (SQLite DB)
 **/data/*.db
 
+# Scripts with credentials (never commit)
+deploy.py
+test_memory.py
+
 # Misc
 *.log
