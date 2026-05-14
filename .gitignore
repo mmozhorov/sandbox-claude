@@ -1,0 +1,32 @@
+node_modules/
+dist/
+__pycache__/
+*.pyc
+.env
+.env.local
+
+# Media / personal files
+*.fb2
+*.mp3
+*.wav
+*.pdf
+*.png
+*.jpg
+*.jpeg
+
+# Personal directories
+finance/
+green-card-lottery-2026/
+north-west-trip/
+south-west-trip/
+keyboard-cleaning/
+legacy/
+chat-server/
+cv-analyzer/
+kalininsky_sqm_price.png
+
+# Local Claude settings
+.claude/
+
+# Misc
+*.log

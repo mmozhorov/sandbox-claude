@@ -1,0 +1,29 @@
+services:
+  mcp-sre:
+    build: .
+    container_name: mcp-sre
+    restart: unless-stopped
+    ports:
+      - "127.0.0.1:3100:3100"
+    volumes:
+      - /var/run/docker.sock:/var/run/docker.sock:ro
+      - lessons_data:/data
+    environment:
+      PORT: "3100"
+      MCP_SECRET: ${MCP_SECRET}
+      PROMETHEUS_URL: ${PROMETHEUS_URL:-http://prometheus:9090}
+    networks:
+      - default
+      - monitoring_net
+      - chat_net
+
+volumes:
+  lessons_data:
+
+networks:
+  monitoring_net:
+    external: true
+    name: monitoring_default
+  chat_net:
+    external: true
+    name: chat-server_default

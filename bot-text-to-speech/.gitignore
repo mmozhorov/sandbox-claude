@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.venv/
+venv/
+env/
+.env
+
+# Node
+node_modules/
+
+# Generated audio & test files
+*.mp3
+test_sample/
+test_sample_filipp/
+
+# Large book files (use your own)
+*.fb2
+
+# IDE
+.idea/
+.vscode/
