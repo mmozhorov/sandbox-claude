@@ -28,5 +28,8 @@ kalininsky_sqm_price.png
 # Local Claude settings
 .claude/
 
+# Data files (SQLite DB)
+**/data/*.db
+
 # Misc
 *.log

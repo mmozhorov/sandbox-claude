@@ -7,7 +7,7 @@ services:
       - "127.0.0.1:3100:3100"
     volumes:
       - /var/run/docker.sock:/var/run/docker.sock:ro
-      - lessons_data:/data
+      - ./data:/data
     environment:
       PORT: "3100"
       MCP_SECRET: ${MCP_SECRET}
@@ -16,9 +16,6 @@ services:
       - default
       - monitoring_net
       - chat_net
-
-volumes:
-  lessons_data:
 
 networks:
   monitoring_net:
